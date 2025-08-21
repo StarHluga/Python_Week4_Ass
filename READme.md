@@ -1,4 +1,4 @@
-## Challenge: Create a program that reads a text file, processes its content, and writes the results to a new file.
+# Challenge: Create a program that reads a text file, processes its content, and writes the results to a new file
 
 📌 **Task Requirements** :
 Create a file called input.txt and write at least five lines of text into it.
@@ -8,6 +8,8 @@ Count the number of words in the file.
 Convert all text to uppercase.
 Write the processed text and the word count to a new file called output.txt.
 Print a success message once the new file is created.
+
+## Assignment
 
 **File Read & Write Challenge** 🖋️: Create a program that reads a file and writes a modified version to a new file.
 **Error Handling Lab** 🧪: Ask the user for a filename and handle errors if it doesn’t exist or can’t be read.
